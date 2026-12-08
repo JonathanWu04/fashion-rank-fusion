@@ -1,0 +1,44 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+
+# Local configuration and credentials
+.env*
+*.key
+*.pem
+
+# Course data, private catalogs and exported predictions
+data/
+datasets/
+features/
+images/
+item_ids.json
+*.csv
+*.parquet
+*.jsonl
+*.npy
+*.npz
+*.jpg
+*.jpeg
+
+# Checkpoints, experiment runs and archives
+runs/
+artifacts/
+checkpoints/
+outputs/
+*.pkl
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.onnx
+*.zip
+*.tar
+*.tar.*
+*.tgz
